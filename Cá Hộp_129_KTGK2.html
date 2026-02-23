@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cá Hộp 12.9 - Đà Lạt 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<script>
+window.addEventListener('scroll', reveal);
+
+function reveal(){
+    var reveals = document.querySelectorAll('.reveal');
+
+    for(var i=0;i<reveals.length;i++){
+        var windowHeight = window.innerHeight;
+        var elementTop = reveals[i].getBoundingClientRect().top;
+        var elementVisible = 150;
+
+        if(elementTop < windowHeight - elementVisible){
+            reveals[i].classList.add('active');
+        }
+    }
+}
+</script>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">Cá Hộp 12.9</div>
+<ul>
+<li><a href="#home">Trang chủ</a></li>
+<li><a href="#about">Giới thiệu</a></li>
+<li><a href="#timeline">Hoạt động</a></li>
+<li><a href="#gallery">Khoảnh khắc</a></li>
+</ul>
+</nav>
+
+<header id="home" class="hero">
+<div class="hero-text">
+<h1>CÁ HỘP 12.9</h1>
+<p>Hành trình thanh xuân tại Đà Lạt 2026</p>
+<div class="card">
+        <img src="đà lạt.jpg">
+<a href="#about" class="btn">Khám phá</a>
+</div>
+</header>
+
+<section id="about" class="reveal">
+<h2>Giới thiệu chuyến đi</h2>
+<p>
+Chúng em là tập thể học sinh lớp 12.9 – nhóm "Cá hộp" đến từ trường THPT Huỳnh Văn Nghệ.
+Website này được xây dựng như một cuốn nhật ký điện tử nhằm lưu giữ và chia sẻ
+những khoảnh khắc đáng nhớ trong chuyến dã ngoại của chúng em tại thành phố Đà Lạt
+vào tháng 01 năm 2026.
+</p>
+
+<p>
+Hành trình này không chỉ đơn thuần là một chuyến tham quan mà còn là cơ hội để
+mỗi thành viên trong lớp tạm gác lại áp lực học tập cuối cấp, cùng nhau khám phá
+vẻ đẹp thơ mộng của thành phố ngàn hoa, trải nghiệm những hoạt động tập thể đầy
+ý nghĩa và vun đắp thêm tình bạn dưới mái trường thân yêu.
+</p>
+
+<p>
+Thông qua từng chặng đường, từng tiếng cười và từng bức ảnh kỷ niệm,
+chuyến đi đã giúp chúng em thêm gắn bó và tạo nên những ký ức thanh xuân
+rực rỡ – những kỷ niệm sẽ theo chúng em trên hành trình trưởng thành sau này.
+</p>
+
+<h3>Thời gian: 23 – 25/01/2026</h3>
+<h3>Địa điểm: Đà Lạt – Lâm Đồng</h3>
+</section>
+<div class="card">
+        <img src="3 đứa.jpg">
+        </div>
+
+<section id="activities" class="reveal">
+<h2>Các hoạt động tham quan</h2>
+
+<div class="activity-box">
+
+<div class="activity">
+<h3>Quê Garden</h3>
+<p>
+Điểm dừng chân đầu tiên trong hành trình là Quê Garden –
+nơi chúng em được hòa mình vào không gian thiên nhiên
+xanh mát, chiêm ngưỡng cảnh quan đậm chất Đà Lạt
+và cùng nhau lưu lại những bức ảnh kỷ niệm đáng nhớ.
+</p>
+<div class="card">
+        <img src=" quê garden.jpg">
+</div>
+
+<div class="activity">
+<h3>Ẩm thực Đà Lạt</h3>
+<p>
+Tại chợ đêm Đà Lạt, chúng em được trải nghiệm
+không khí nhộn nhịp về đêm, thưởng thức ẩm thực
+đặc trưng và khám phá nét văn hóa địa phương
+qua từng gian hàng.
+</p>
+<div class="card">
+        <img src="ẩm thực.jpg">
+
+</div>
+
+<div class="activity">
+<h3>Thiền Viện Trúc Lâm</h3>
+<p>Không gian thanh tịnh tại Thiền Viện Trúc Lâm
+giúp chúng em cảm nhận được vẻ đẹp yên bình,
+trang nghiêm giữa núi rừng Đà Lạt, mang đến
+những phút giây thư giãn và lắng đọng.
+</p>
+<div class="card">
+        <div class="card">
+        <img src="thiện viện trúc lâm.jpg">
+</div>
+
+<div class="activity">
+<h3>Nhà Thờ Con Gà</h3>
+<p>
+Nhà Thờ Con Gà với kiến trúc cổ kính đặc trưng
+là một trong những địa điểm tham quan nổi bật,
+giúp chúng em hiểu thêm về lịch sử và văn hóa
+của thành phố.
+</p>
+<div class="card">
+        <img src="nhà thờ.jpg">
+</div>
+
+<div class="activity">
+<h3>Giao lưu Cồng Chiêng</h3>
+<p>
+Hoạt động giao lưu văn hóa Cồng Chiêng mang lại
+trải nghiệm mới mẻ khi chúng em được hòa mình
+vào âm nhạc truyền thống, góp phần làm phong phú
+hơn hành trình khám phá.
+</p>
+<div class="card">
+        <img src="cồng chiêng.jpg">
+</div>
+
+</div>
+</section>
+
+<section id="gallery" class="reveal">
+<h2>Khoảnh khắc đáng nhớ</h2>
+
+<div class="gallery">
+<img src="ảnh lớp .jpg">
+<img src="ảnh lớp 1.jpg">
+<img src="ảnh lớp 2.jpg">
+<img src="ảnh lớp 3.jpg">
+<img src="ảnh lớp 4.jpg">
+<img src="ảnh lớp 5.jpg">
+</div>
+
+</section>
+
+<footer id="lienhe">
+    <p>Email: Trường THPT Huỳnh Văn Nghệ</p>
+    <p>Liên hệ:</p>
+    <p>Phan Lý Bảo Trân - 38</p>
+    <p>Đỗ Phương Quyên - 32</p>
+    <p>Nguyễn Hoàng Phương Ngân - 21</p>
+    <p>Lớp 12.9</p>
+</footer>
+
+</body>
+</html>
